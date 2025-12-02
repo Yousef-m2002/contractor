@@ -1,0 +1,145 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            
+            
+     }
+
+     :root{
+     --main-color: #223558;
+     --second-color: #ff5c1c;
+     --second-font: "Segoe Script", "Bradley Hand", cursive;
+     --main-width:84%;
+     --margin:180px;
+}
+.Join-an-Upcoming{
+    width: var(--main-width);
+    margin: var(--margin) auto 50px;
+    display: flex;
+    gap: 70px;
+}
+.Join-an-Upcoming .section-1{
+   background-color:rgb(255, 250, 231) ;
+   padding: 15px;
+   border-radius: 10px;
+   text-align: center;
+}
+.Join-an-Upcoming .section-1 h3{
+  color: var(--main-color);
+  font-weight: 800;
+  font-size: clamp(18px ,4vw ,20px);
+  padding: 10px 0 20px ;
+}
+.Join-an-Upcoming .section-1 h2{
+  color: var(--second-color);
+  font-family: var(--second-font);
+}
+.Join-an-Upcoming .section-1 p{
+  color: var(--main-color);
+  font-size: 15px;
+  padding:  0 5px;
+}
+.Join-an-Upcoming .section-1 p a{
+  color: var(--second-color);
+  font-size: 15px;
+  text-decoration: none;
+  transition: 0.6s;
+}
+.Join-an-Upcoming .section-1 p a:hover{
+  color: var(--main-color);
+
+}
+.Join-an-Upcoming .section-1 img{
+        width: 300px;
+   
+}
+.Join-an-Upcoming .section-1 button{
+        border: none;
+        margin: 20px 0;
+        padding: 15px 20px;
+        border-radius: 5px;
+   background-color: var(--second-color);
+   transition: 0.6s;
+}
+.Join-an-Upcoming .section-1 button a{
+   color: white;
+   font-weight: 500;
+   font-size: 16px;
+   text-decoration: none;
+
+}
+.Join-an-Upcoming .section-1 button:hover{
+  background-color: #ff5c1cc8;
+}
+
+
+/* //////////// */
+.Join-an-Upcoming .section-2 .t {
+    color: var(--second-color);
+    font-family: var(--second-font);
+    font-size: clamp( 22px,4vw ,34px);
+    margin: 0 0 20px 0;
+    padding: 0;
+}
+.Join-an-Upcoming .section-2 div{
+   background-color:rgb(255, 250, 231) ;
+   padding: 25px;
+   border-radius: 10px;
+
+   
+}
+.Join-an-Upcoming .section-2 div h2{
+  color: var(--main-color); 
+     margin:0 0 20px 0;
+
+}
+.Join-an-Upcoming .section-2 div h3{
+  color: var(--second-color);
+    font-size: 15px;
+
+
+}
+.Join-an-Upcoming .section-2 div p{
+ color: #223558b2;
+ line-height: 1.6;
+   font-size: clamp( 16px,4vw ,19px);
+ font-weight: 100;
+ padding: 25px 0;
+}
+.Join-an-Upcoming .section-2 div button{
+        border: none;
+        margin: 20px 0;
+        padding: 15px 20px;
+        border-radius: 5px;
+   background-color: var(--second-color);
+   transition: 0.6s;
+}
+.Join-an-Upcoming .section-2 div button a{
+   color: white;
+   font-weight: 700;
+   font-size: 16px;
+   text-decoration: none;
+
+}
+.Join-an-Upcoming .section-2 div button:hover{
+  background-color: #ff5c1cc8;
+}
+
+ @media (max-width: 1000px) {
+.Join-an-Upcoming{
+    width: 95%;
+   flex-direction: column-reverse;
+}
+.Join-an-Upcoming .section-1 img{
+        width: 300px;
+   
+}
+}
+ @media (max-width: 500px) {
+.Join-an-Upcoming .section-1 img{
+        width: 200px;
+   
+}
+}

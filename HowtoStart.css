@@ -1,0 +1,63 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;    
+     }
+
+     :root{
+     --main-color: #223558;
+     --second-color: #ff5c1c;
+     --second-font: "Segoe Script", "Bradley Hand", cursive;
+     --main-width:55%;
+     --margin:170px;
+}
+
+.How-to-Start{
+    width: var(--main-width);
+    margin:  var(--margin) auto;
+    color: var(--main-color);
+    line-height: 1.5;
+}
+.How-to-Start .container h1{
+   font-weight: 300;
+   font-size: clamp(22px ,4vw ,34px);
+
+}
+.How-to-Start .container p{
+  padding: 15px 0;
+    font-size: 18px;
+    font-weight: 300;
+      color:#223558d2;
+}
+.How-to-Start .container img{
+  width: 100%;  
+
+}
+.How-to-Start .container p span {
+  color: var(--second-color);
+}
+.How-to-Start .container h2 {
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.How-to-Start .container li {
+    position: relative;
+    left: 20px;
+    font-weight: 800;
+    font-size: clamp(18px ,4vw ,22px);
+     padding-left: 10px;
+
+}
+.How-to-Start .container .dis-ol span {
+    color: var(--main-color);
+    font-weight: 800;
+
+}
+
+ @media (max-width: 1100px) {
+    .How-to-Start{
+    width:95%;
+   
+}
+}

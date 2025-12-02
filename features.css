@@ -1,0 +1,139 @@
+:root{
+     --main-color: #223558;
+     --second-color: #ff5c1c;
+     --second-font: "Segoe Script", "Bradley Hand", cursive;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  padding: 20px 0;
+  flex-wrap:wrap;
+   
+}
+
+.main-nav .nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #444;
+  transition: 0.3s ease;
+     padding-bottom: 20px;  
+}
+
+.main-nav .nav-item:hover{
+    scale:1.1;
+}
+.nav-item.active {
+  position: relative;
+  padding-bottom: 18px;
+}
+
+.nav-item.active::after {
+  content: "";
+  position: absolute;
+  left: 20%;
+  bottom: -10px;
+  width: 90px;
+  height: 20px;
+  border-top: 4px solid var(--second-color);
+  border-color :var(--second-color) transparent transparent transparent;
+  border-radius: 90%;
+  transform: rotate(-4deg) translateY(4px) scaleX(1.3);
+}
+
+.main-nav .nav-item  span{
+    font-size: clamp(20px ,4vw,25px);
+    color: #223558e0;
+    font-family:var(--second-font);
+    font-weight:700;
+}
+.main-nav .nav-icon {
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+
+/* .main-nav .nav-item:hover {
+  color: #007bff; 
+} */
+
+.main-nav .nav-item:hover .nav-icon {
+  transform: translateY(-2px);
+  opacity: 0.8;
+}
+
+.main-nav .nav-text {
+  font-weight: 500;
+}
+.nav-item .nav-icon {
+  color: #223558;
+}
+
+/* //////////////////////////// */
+
+.features-section {
+  padding: 30px 0;
+  width: 85%;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+ color:var(--main-color);
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+ 
+  flex: 1 1 300px;  
+  max-width: 300px; 
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card img {
+  width: 100%;
+  max-width: 220px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  
+}
+body{
+      background-color: #fff7edff;
+}
+.feature-card p {
+  font-size: clamp(15px ,4vw , 17px);
+  line-height: 1.5;
+  color: #223558d1
+  
+}
+
+/* @media (max-width: 600px) {
+  .feature-card {
+    padding: 20px;
+    max-width: 100%;
+  }
+  .feature-card h3 {
+    font-size: 18px;
+  }
+  .feature-card p {
+    font-size: 14px;
+  }
+} */

@@ -1,0 +1,34 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            
+            
+     }
+
+     :root{
+     --main-color: #223558;
+     --second-color: #ff5c1c;
+     --second-font: "Segoe Script", "Bradley Hand", cursive;
+     --main-width:84%;
+     --margin:180px;
+}
+.What-New{
+    width: var(--main-width);
+    margin: var(--margin) auto 50px;
+    text-align: center;
+}
+.What-New h1{
+    font-family: var(--second-font);
+    color: var(--second-color);
+}
+.What-New h4{
+    font-weight: 800;
+    color: var(--main-color);
+}
+.What-New h2{
+    font-weight: 800;
+    color: var(--main-color);
+    padding: 10px 0 20px ;
+}

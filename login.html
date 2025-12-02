@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In - Contractor Foreman</title>
+    <link rel="stylesheet" href="login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <div class="login">
+      <div class="container">
+        <div class="sign-in-tab">Sign In</div>
+        <div class="form-card">
+          <div class="logo">
+            <div class="logo-container">/////////////////</div>
+          </div>
+
+          <form id="loginForm" novalidate>
+            <div class="form-group">
+              <label for="username">Username (May be your Email)</label>
+              <div class="input-wrapper" id="usernameWrapper">
+                <span
+                  class="input-icon"
+                  style="padding: 10px; color: #21254e; font-size: 18px"
+                >
+                  <i class="bi bi-person"></i>
+                </span>
+                <input
+                  type="text"
+                  id="username"
+                  name="username"
+                  class="form-control"
+                  placeholder="Enter Your Username"
+                  required
+                />
+              </div>
+              <div class="error-message" id="usernameError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password</label>
+              <div class="input-wrapper" id="passwordWrapper">
+                <span
+                  class="input-icon"
+                  style="padding: 10px; color: #1a255c; font-size: 16px"
+                >
+                  <i class="bi bi-lock"></i>
+                </span>
+
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="form-control"
+                  placeholder="••••••"
+                  required
+                  minlength="6"
+                />
+                <span class="toggle-password" id="togglePassword"
+                  ><i class="bi bi-eye"></i
+                ></span>
+              </div>
+              <div class="error-message" id="passwordError"></div>
+            </div>
+
+            <div class="remember-forgot">
+              <div class="checkbox-wrapper">
+                <input type="checkbox" id="rememberMe" name="rememberMe" />
+                <label for="rememberMe">Remember Me</label>
+              </div>
+              <a href="#" class="forgot-link">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn-login">Login</button>
+
+            <div class="alternative-login">
+              <a href="#">Login Via One Time Code</a>
+              <a href="#">Login Via Email</a>
+            </div>
+
+            <div class="divider">
+              <span>OR</span>
+            </div>
+
+            <div class="signup-section">
+              Don't have an account yet? <a href="#">Sign Up!</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="copyright">© Copyright 2025. All Rights Reserved.</div>
+        <div class="hiring">
+          <span
+            class="input-icon"
+            style="padding: 5px; color: #ff7300db; font-size: 18px"
+          >
+            <i class="bi bi-volume-up"></i>
+          </span>
+          <a href="">
+            We are hiring! Do you know someone who loves helping contractors?
+          </a>
+        </div>
+      </div>
+      <div class="content">
+
+        <h3>QuickBooks Online Users</h3>
+        <p>
+          Intuit now requires that users with access to integration
+          configuration settings be automatically logged out after 30 minutes of
+          inactivity. We recommend using a password manager with auto-login for
+          convenience.
+        </p>
+
+        <h3>QuickBooks Desktop Users</h3>
+        <p>
+          Effective January 1, 2026, Contractor Foreman will discontinue support
+          for all versions of the QuickBooks Desktop connector. We are focusing
+          on QuickBooks Online and Xero integrations. Speak to your accountant
+          about migrating.
+        </p>
+
+        <h3>Quarter 3 - 2025 Highlights</h3>
+        <p>
+          Fall has arrived, bringing new features and enhancements! This
+          quarter, several highly anticipated updates are being released.
+        </p>
+
+        <h3>New Features Q&A</h3>
+        <p><strong>When:</strong> Friday, October 10, 2:00–2:45 PM EST</p>
+        <p><strong>Focus:</strong> New features only (deep dive + live Q&A)</p>
+
+        <h3>Future Update Announcements</h3>
+        <ul>
+          <li>
+            Offline Timecards development is complete. Beta testers needed for
+            low/no-service sites. Contact
+            <a href="mailto:support@contractorforeman.com"
+              >support@contractorforeman.com</a
+            >.
+          </li>
+          <li>
+            Xero integration is under internal testing. Release date will be
+            announced when stable.
+          </li>
+          <li>
+            Partnerships with BBSI and HUB International to simplify payroll,
+            insurance, and project management.
+          </li>
+        </ul>
+
+        <h3>Module Updates</h3>
+
+        <h4>Change Orders</h4>
+        <ul>
+          <li>Item Sections available and can be imported into others.</li>
+          <li>
+            Dynamic Assigned-To fields added (Estimator, Project Manager,
+            Other).
+          </li>
+          <li>Item Variations enabled.</li>
+          <li>Multi-select and Delete options for items.</li>
+          <li>Import from CO/COR or Template clearly indicates record type.</li>
+          <li>SOV displays Change Orders in Sections.</li>
+        </ul>
+
+        <h4>Chat</h4>
+        <p>Users can type freely; the typing field now expands as needed.</p>
+
+        <h4>Files and Photos</h4>
+        <p>Move and copy files/photos easily from Action Items menu.</p>
+
+        <h4>Purchase Orders</h4>
+        <p>SKU field carries over when importing items.</p>
+
+        <h4>Schedule</h4>
+        <ul>
+          <li>Improved performance and stability.</li>
+          <li>Baseline and Actual labels accurately reflected.</li>
+          <li>Reports available on Baseline and Actual data.</li>
+          <li>Assigned To selections improved.</li>
+        </ul>
+
+        <h4>To-Do’s</h4>
+        <p>Private To-Dos now clarify confidentiality to assigned users.</p>
+
+        <h4>Inspections</h4>
+        <p>Add Due Date and Completed Date to Assigned Inspection tasks.</p>
+
+        <h4>Estimates</h4>
+        <p>Percentage Markup editable directly from Item list view.</p>
+
+        <h4>Invoices</h4>
+        <p>Scroll-to-top arrow added for lengthy payment applications.</p>
+
+        <h4>Subcontracts</h4>
+        <p>Additional filters by Status and Date added.</p>
+
+        <h4>Opportunities</h4>
+        <p>
+          “Copy from Contact” button allows quickly adding customer address.
+        </p>
+
+        <h4>Safety Meetings</h4>
+        <ul>
+          <li>“Created By” tag fixed.</li>
+          <li>Quick filter toggle for attended meetings.</li>
+          <li>Included in Contractor’s Documents section.</li>
+        </ul>
+
+        <h4>Reports</h4>
+        <p>Reportable fields displayed alphabetically in the new UI.</p>
+
+        <h4>RFI’s and Notices</h4>
+        <p>
+          Title field added; rolled out to previously missing locations
+          including PDF exports.
+        </p>
+
+        <h4>Global Change</h4>
+        <p>
+          New icons for Templates and Records implemented for easier
+          identification.
+        </p>
+
+        <h4>Cost Item Database</h4>
+        <p>Bulk Markup feature updated for quick percentage adjustments.</p>
+
+        <h4>Equipment</h4>
+        <p>Details pop-out improved to indicate equipment usage clearly.</p>
+
+        <h4>Projects</h4>
+        <p>SOV now displays Change Orders in Sections.</p>
+
+        <h4>Depreciation Notices</h4>
+        <p class="highlight">
+          Effective January 1, 2026, Contractor Foreman will cease
+          sending/receiving data to QuickBooks Desktop. Transition to Online or
+          Xero.
+        </p>
+
+        <h4>Custom Reports</h4>
+        <p>
+          Old UI will phase out early 2026. Recreate old reports in the new
+          builder before January 1st.
+        </p>
+
+        <h4>Partner Program</h4>
+        <p>Refer others and earn rewards.</p>
+
+        <p>
+          As always, we continue building alongside our Contractors with many
+          small fixes and enhancements released this quarter.
+        </p>
+
+        <p>
+          Happy Fall!<br />
+          Your Friends at Contractor Foreman
+        </p>
+      </div>
+    </div>
+    <script src="login.js"></script>
+  </body>
+</html>
